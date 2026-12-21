@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1328" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%2360f7ff' d='M24 0 4 24h14l-4 16 22-26H22z'/%3E%3C/svg%3E"
+    />
+    <title>异能靶场 · Gesture Arena</title>
+    <script type="module" crossorigin src="./assets/index-f8A4lEAt.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BRI9h-7x.css">
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="field" aria-label="体感技能训练场，点按画面试放技能"></canvas>
+      <div class="shade"></div>
+      <header>
+        <h1>
+          <svg viewBox="0 0 52 44" fill="currentColor">
+            <path
+              d="M0 38 17 5h12L12 38zm17 0 9-17h12l-9 17zM34 5h16l-6 11H28z"
+            /></svg
+          >异能靶场<span>GESTURE ARENA</span>
+        </h1>
+        <div class="tools">
+          <button id="status" title="摄像头">
+            <i></i><span>摄像头未开启</span></button
+          ><button id="sound" title="关闭音效"></button
+          ><button id="full" title="全屏"></button
+          ><button id="help" title="玩法说明"></button>
+        </div>
+      </header>
+      <section id="options">
+        <button id="assist" aria-pressed="true">辅助瞄准 <b>开</b></button
+        ><button hidden id="volley">飞刀齐发</button>
+        <div id="skins" hidden>
+          <button>迪迦</button><button>赛文</button><button>艾斯</button>
+        </div>
+      </section>
+      <div class="score">
+        <span id="targetIcon"></span> <span id="scoreTitle">命中</span>
+        <b id="hits">00</b><button id="reset" title="重置命中数"></button>
+      </div>
+      <aside class="guide">
+        <button id="fold" aria-expanded="true">
+          <span id="scan"></span>动作指引 <span id="chevron"></span>
+        </button>
+        <div class="guide-body">
+          <div id="diagram"></div>
+          <ol></ol>
+          <button id="learn">查看动作演示 <span>›</span></button>
+        </div>
+      </aside>
+      <section id="preview" hidden>
+        <video muted autoplay playsinline></video><canvas id="bones"></canvas
+        ><button id="hide" title="隐藏镜像预览">×</button>
+      </section>
+      <button hidden id="show">显示预览</button>
+      <div id="notice" role="status" hidden></div>
+      <div id="dock">
+        <div id="feedback" hidden>
+          <span></span>
+          <div></div>
+        </div>
+        <nav aria-label="选择技能"></nav>
+        <div class="controls">
+          <button id="camera"></button><button id="demo"></button>
+        </div>
+      </div>
+      <div class="meter">
+        <div>
+          <span id="powerIcon"></span><strong>100</strong><small>/ 100</small>
+        </div>
+        <div class="track"><div></div></div>
+      </div>
+      <dialog>
+        <button id="close" title="关闭">×</button>
+        <div id="content"></div>
+      </dialog>
+    </main>
+  </body>
+</html>

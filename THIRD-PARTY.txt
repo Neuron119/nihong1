@@ -1,0 +1,6 @@
+MediaPipe Tasks Vision (@mediapipe/tasks-vision, JavaScript and WebAssembly)
+Copyright The MediaPipe Authors. Apache License 2.0, see Apache-2.0.txt.
+https://github.com/google-ai-edge/mediapipe
+Models: Google MediaPipe Hand Landmarker and Pose Landmarker Lite.
+
+本项目为非官方互动演示。使用的游戏及影视图像来自用户提供的《无畏契约》和奥特曼系列截图，相关权利归各自权利人。以上软件许可不授予这些图像的使用权。
